@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name" translatable="false">UMB U1A2</string>
+    <string name="Menu" translatable="false">Button</string>
+    <string name="title_activity_menu_prueba" translatable="false">MenuPrueba</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label" translatable="false">First Fragment</string>
+    <string name="second_fragment_label" translatable="false">Second Fragment</string>
+    <string name="next" translatable="false">Next</string>
+    <string name="previous" translatable="false">Volver</string>
+
+    <!-- Strings used for fragments for main activity -->
+    <string name="program_name" translatable="false">Ingenieria de Software</string>
+    <string name="name_course" translatable="false">Programacion en Plataformas Moviles 2</string>
+    <string name="name_student" translatable="false">Christian David Garzón Pinilla</string>
+    <string name="period_and_year" translatable="false">6 Semestre, Año 2025</string>
+    <string name="name_teacher" translatable="false">Robert Osorio Torres</string>
+
+    <!-- Strings used for fragments for main menu -->
+    <string name="title_menu" translatable="false">Menu Prinicipal</string>
+    <string name="button1_main_menu" translatable="false">Pagina institucional UMB</string>
+    <string name="button2_main_menu" translatable="false">Buscar Paginas</string>
+    <string name="button3_main_menu" translatable="false">Mensajes</string>
+
+    <!-- Strings used for fragments for other activities -->
+    <string name="institutional_page_umb" translatable="false">Pagina Institucional UMB</string>
+    <string name="enter_url_page" translatable="false">Ingrese una url valida</string>
+    <string name="load_page" translatable="false">Cargar Pagina</string>
+    <string name="data_register" translatable="false">Registrar Datos</string>
+    <string name="submit" translatable="false">Enviar</string>
+    <string name="name" translatable="false">Nombres</string>
+    <string name="age" translatable="false">Edad</string>
+    <string name="lastname" translatable="false">Apellidos</string>
+    <string name="registered_data" translatable="false">Datos Registrados</string>
+</resources>
